@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener ('DOMContentLoaded', () => {
     const navToggle = document.querySelector('.nav-toggle');
     const navMenu = document.querySelector('.nav-menu');
 
@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 navMenu.classList.remove('open');
             });
         });
-    }
+    })
 
     // ============================================
     // JS Showcase: Demo 1 — Counter
@@ -44,3 +44,5 @@ document.addEventListener('DOMContentLoaded', () => {
         decrementBtn.addEventListener('click', () => {
             count--;
             updateCounter();
+        })
+    }
